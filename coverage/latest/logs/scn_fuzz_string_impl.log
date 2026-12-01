@@ -1,23 +1,4 @@
-INFO: Running with entropic power schedule (0xFF, 100).
-INFO: Seed: 3244644294
-MERGE-OUTER: 280 files, 0 in the initial corpus, 0 processed earlier
-MERGE-OUTER: attempt 1
-INFO: Running with entropic power schedule (0xFF, 100).
-INFO: Seed: 3244664887
-INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 1048576 bytes
-MERGE-INNER: using the control file '/tmp/libFuzzerTemp.Merge466.txt'
-MERGE-INNER: 280 total files; 0 processed earlier; will process 280 files now
-#1	pulse  exec/s: 0 rss: 29Mb
-#2	pulse  exec/s: 0 rss: 29Mb
-#4	pulse  exec/s: 0 rss: 29Mb
-#8	pulse  exec/s: 0 rss: 29Mb
-#16	pulse  exec/s: 0 rss: 29Mb
-#32	pulse  exec/s: 0 rss: 29Mb
-#64	pulse  exec/s: 0 rss: 29Mb
-#128	pulse  exec/s: 0 rss: 29Mb
-#256	pulse  exec/s: 0 rss: 29Mb
-#280	DONE   exec/s: 0 rss: 29Mb
-MERGE-OUTER: successful in 1 attempt(s)
-MERGE-OUTER: the control file has 34353 bytes
-MERGE-OUTER: consumed 0Mb (28Mb rss) to parse the control file
-MERGE-OUTER: 0 new files with 0 new features added; 0 new coverage edges
+/github/workspace/build-out/scn_fuzz_string_impl: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.33' not found (required by /github/workspace/build-out/scn_fuzz_string_impl)
+/github/workspace/build-out/scn_fuzz_string_impl: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.38' not found (required by /github/workspace/build-out/scn_fuzz_string_impl)
+/github/workspace/build-out/scn_fuzz_string_impl: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.32' not found (required by /github/workspace/build-out/scn_fuzz_string_impl)
+/github/workspace/build-out/scn_fuzz_string_impl: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.34' not found (required by /github/workspace/build-out/scn_fuzz_string_impl)
